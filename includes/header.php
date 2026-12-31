@@ -21,7 +21,7 @@
 <!-- ===== HEADER (à mettre dans includes/header.php) ===== -->
 <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
     <nav class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
-        <a href="index.php" class="text-xl font-extrabold text-indigo-600">CovoitGo</a>
+        <a href="../index.php" class="text-xl font-extrabold text-indigo-600">CovoitGo</a>
         <div class="hidden items-center gap-6 md:flex">
             <!-- PHP : ces liens viendront de la méthode getMenu() du profil connecté -->
                 <a href="../pages/recherche.php" class="text-sm font-semibold hover:text-indigo-600 text-slate-600">Rechercher</a>
